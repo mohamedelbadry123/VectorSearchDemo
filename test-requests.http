@@ -1,0 +1,80 @@
+### 1. Health Check - Verify API is running and get current collection count
+GET http://localhost:5000/api/products/health
+Accept: application/json
+
+###
+
+### 2. Seed Products - Populate the vector database with predefined laptop products
+POST http://localhost:5000/api/products/seed
+Accept: application/json
+Content-Type: application/json
+
+{}
+
+###
+
+### 3. Collection Info - Get collection name and total number of vectors
+GET http://localhost:5000/api/products/collection/info
+Accept: application/json
+
+###
+
+### 4. Search Example 1 - Affordable laptop for students
+POST http://localhost:5000/api/products/search
+Accept: application/json
+Content-Type: application/json
+
+{
+  "query": "affordable laptop for students",
+  "limit": 5
+}
+
+###
+
+### 5. Search Example 2 - Gaming computer with good graphics
+POST http://localhost:5000/api/products/search
+Accept: application/json
+Content-Type: application/json
+
+{
+  "query": "gaming computer with good graphics",
+  "limit": 5
+}
+
+###
+
+### 6. Search Example 3 - Portable notebook for business travel
+POST http://localhost:5000/api/products/search
+Accept: application/json
+Content-Type: application/json
+
+{
+  "query": "portable notebook for business travel",
+  "limit": 5
+}
+
+###
+
+### 7. Search Example 4 - High performance machine
+POST http://localhost:5000/api/products/search
+Accept: application/json
+Content-Type: application/json
+
+{
+  "query": "high performance machine",
+  "limit": 5
+}
+
+###
+
+### 8. Search Example 5 - Cheap computer for college
+POST http://localhost:5000/api/products/search
+Accept: application/json
+Content-Type: application/json
+
+{
+  "query": "cheap computer for college",
+  "limit": 5
+}
+
+
